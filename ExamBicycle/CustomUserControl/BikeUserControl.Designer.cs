@@ -62,7 +62,7 @@
             // pictureBox1
             // 
             this.pictureBox1.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
-            this.pictureBox1.Location = new System.Drawing.Point(21, 18);
+            this.pictureBox1.Location = new System.Drawing.Point(22, 18);
             this.pictureBox1.Name = "pictureBox1";
             this.pictureBox1.Size = new System.Drawing.Size(188, 139);
             this.pictureBox1.SizeMode = System.Windows.Forms.PictureBoxSizeMode.StretchImage;
@@ -115,6 +115,7 @@
             this.Controls.Add(this.pictureBox1);
             this.Name = "BikeUserControl";
             this.Size = new System.Drawing.Size(1111, 171);
+            this.Click += new System.EventHandler(this.BikeUserControl_Click);
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).EndInit();
             this.ResumeLayout(false);
 

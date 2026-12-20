@@ -99,5 +99,11 @@ namespace ExamBicycle.CustomUserControl
                 this.BackColor = ColorTranslator.FromHtml("#FFFFFF");
             }
         }
+
+        private void BikeUserControl_Click(object sender, EventArgs e)
+        {
+            ProductForm productForm = new ProductForm();
+            productForm.ShowDialog();
+        }
     }
 }
